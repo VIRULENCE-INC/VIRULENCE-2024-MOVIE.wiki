@@ -33,6 +33,13 @@ Stay tuned for updates, including exclusive behind-the-scenes content and more t
 **Runtime**: 120 minutes  
 **Genre**: Sci-Fi, Thriller  
 
+---
+
+## Watch
+
+- [Watch Trailer on Modies](https://modies.vercel.app/)
+- [Watch Full Movie on Modies](https://modies.vercel.app/)
+
 **Explore More:**
 Feel free to navigate through the sections in the sidebar to learn more about the movie.
 
